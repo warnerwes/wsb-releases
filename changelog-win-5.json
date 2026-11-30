@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "5.0.37",
+      "date": "2026-11-30",
+      "features": [
+        "When To-do has no ready tasks for a learning period, it shows how many samples that period still needs.",
+        "Sync coursework checks existing Schoology assignments for submitted and graded work. You can run it after updating to find papers already turned in."
+      ],
+      "bugs": [
+        "Buddy keeps the submitted paper when a newer draft exists and can recover a previously downloaded draft on sync.",
+        "Grade, Compare and To-do use the same student names and saved aliases to find the right course.",
+        "Sample suggestions use your choice, then the date on the work, then the turn-in date. A unit number no longer moves work to a different learning period.",
+        "Compare reopens the selected paper after an edit. A PCA check that finds no new samples now shows when it has finished."
+      ]
+    },
+    {
       "version": "5.0.36",
       "date": "2026-11-30",
       "features": [
