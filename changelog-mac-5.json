@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "5.0.36",
+      "date": "2026-11-30",
+      "features": [
+        "Sync Now refreshes your Pathways roster and checks for work samples after you accept any roster changes. This uses the matching PCA extension update.",
+        "New PCA files appear in To-do as Buddy imports them."
+      ],
+      "bugs": [
+        "Buddy gives a slow local bridge more time to answer the connection check.",
+        "Roster and work-sample updates wait in order when Buddy is busy reviewing or importing work."
+      ]
+    },
+    {
       "version": "5.0.35",
       "date": "2026-11-28",
       "features": [
