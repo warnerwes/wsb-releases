@@ -14,15 +14,15 @@
       "notes": "New in this version:\n\u2022 Buddy now installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.\n\u2022 Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.\n\u2022 The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.\n\u2022 The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.\n\u2022 Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.\n\u2022 The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.\n\u2022 Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.\n\u2022 A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.\n\u2022 Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.\n\u2022 Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.\n\u2022 The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.\n\u2022 The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look.\n\nFixes:\n\u2022 Up and down arrows on number boxes respond when clicked.\n\u2022 The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.\n\u2022 Long student names in To-do shorten with an ellipsis instead of being cut off.\n\u2022 Checking an update's signature no longer flashes a console window."
     },
     "stable": {
-      "version": "5.0.36",
-      "tag": "v5.0.36",
+      "version": "5.0.37",
+      "tag": "v5.0.37",
       "asset": {
-        "name": "WorkSampleBuddy-5.0.36-windows.exe",
-        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.36/WorkSampleBuddy-5.0.36-windows.exe",
-        "size": 294189304,
-        "sha256": "b72bc7f8b6700a61b48b2af4200b0e93be831447ec7e416aa9ee078694abe7cd"
+        "name": "WorkSampleBuddy-5.0.37-windows.exe",
+        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.37/WorkSampleBuddy-5.0.37-windows.exe",
+        "size": 294193264,
+        "sha256": "12a247b477f8691e3bf150ba4f6554e3725c821c7db613ff7d57a6259536db41"
       },
-      "notes": "New in this version:\n\u2022 Sync Now refreshes your Pathways roster and checks for work samples after you accept any roster changes. This uses the matching PCA extension update.\n\u2022 New PCA files appear in To-do as Buddy imports them.\n\nFixes:\n\u2022 Buddy gives a slow local bridge more time to answer the connection check.\n\u2022 Roster and work-sample updates wait in order when Buddy is busy reviewing or importing work."
+      "notes": "New in this version:\n\u2022 When To-do has no ready tasks for a learning period, it shows how many samples that period still needs.\n\u2022 Sync coursework checks existing Schoology assignments for submitted and graded work. You can run it after updating to find papers already turned in.\n\nFixes:\n\u2022 Buddy keeps the submitted paper when a newer draft exists and can recover a previously downloaded draft on sync.\n\u2022 Grade, Compare and To-do use the same student names and saved aliases to find the right course.\n\u2022 Sample suggestions use your choice, then the date on the work, then the turn-in date. A unit number no longer moves work to a different learning period.\n\u2022 Compare reopens the selected paper after an edit. A PCA check that finds no new samples now shows when it has finished."
     }
   }
 }
