@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version": "5.0.38",
+      "date": "2026-11-30",
+      "features": [
+        "After you fix the work date on a paper you kept out of samples, Grade asks whether to allow it as that learning period's sample."
+      ],
+      "bugs": [
+        "A course card offers Grade instead of Compare for a paper graded only in Schoology, so the paper gets its header in Buddy before you compare.",
+        "When no Schoology gradebook is matched to a course, Buddy says so and points to the course's link in the PCA extension's Course Report."
+      ]
+    },
+    {
       "version": "5.0.37",
       "date": "2026-11-30",
       "features": [
