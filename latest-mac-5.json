@@ -14,15 +14,15 @@
       "notes": "New in this version:\n\u2022 Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.\n\u2022 The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.\n\u2022 The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.\n\u2022 Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.\n\u2022 The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.\n\u2022 Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.\n\u2022 A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.\n\u2022 Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.\n\u2022 Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.\n\u2022 The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.\n\u2022 The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look.\n\nFixes:\n\u2022 Up and down arrows on number boxes respond when clicked.\n\u2022 The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.\n\u2022 Long student names in To-do shorten with an ellipsis instead of being cut off.\n\u2022 If a window won't close for an update, Buddy says so and keeps the update ready."
     },
     "stable": {
-      "version": "5.0.37",
-      "tag": "v5.0.37",
+      "version": "5.0.38",
+      "tag": "v5.0.38",
       "asset": {
-        "name": "WorkSampleBuddy-5.0.37-macos.dmg",
-        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.37/WorkSampleBuddy-5.0.37-macos.dmg",
-        "size": 333805647,
-        "sha256": "06ac6dccd52b55bcaf428b2f001ec6b3698fe124d5f2814c29eda7468131b0df"
+        "name": "WorkSampleBuddy-5.0.38-macos.dmg",
+        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.38/WorkSampleBuddy-5.0.38-macos.dmg",
+        "size": 333813543,
+        "sha256": "4707d92396d224328530b26280936d1b10ce2993a6d9a1bce8f93cdb58f5e662"
       },
-      "notes": "New in this version:\n\u2022 When To-do has no ready tasks for a learning period, it shows how many samples that period still needs.\n\u2022 Sync coursework checks existing Schoology assignments for submitted and graded work. You can run it after updating to find papers already turned in.\n\nFixes:\n\u2022 Buddy keeps the submitted paper when a newer draft exists and can recover a previously downloaded draft on sync.\n\u2022 Grade, Compare and To-do use the same student names and saved aliases to find the right course.\n\u2022 Sample suggestions use your choice, then the date on the work, then the turn-in date. A unit number no longer moves work to a different learning period.\n\u2022 Compare reopens the selected paper after an edit. A PCA check that finds no new samples now shows when it has finished."
+      "notes": "New in this version:\n\u2022 After you fix the work date on a paper you kept out of samples, Grade asks whether to allow it as that learning period's sample.\n\nFixes:\n\u2022 A course card offers Grade instead of Compare for a paper graded only in Schoology, so the paper gets its header in Buddy before you compare.\n\u2022 When no Schoology gradebook is matched to a course, Buddy says so and points to the course's link in the PCA extension's Course Report."
     }
   }
 }
