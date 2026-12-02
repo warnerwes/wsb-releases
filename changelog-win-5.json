@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "5.0.41",
+      "date": "2026-12-02",
+      "features": [
+        "On the Verify screen, a new paper can be moved to another learning period. Click a school day from that period in the calendar and choose Move to LP 3, or pick the period at the top and choose Move. You stay on the paper.",
+        "The button at the top left that shows your class grid is now called Students."
+      ],
+      "bugs": [
+        "When you set a paper to Can be the LP sample, Buddy now lets you use it, even when a rule such as the gradebook rule would have kept it out.",
+        "The sample settings button at the bottom of the Grade page is now the same sliders button as the To-do panel's."
+      ]
+    },
+    {
       "version": "5.0.39",
       "date": "2026-12-01",
       "features": [
