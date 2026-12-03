@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "5.0.42",
+      "date": "2026-12-03",
+      "features": [
+      "Before Buddy sends work to Pathways, it checks that the PCA Extension is answering and that you are signed in to Pathways. If you need to sign in, Buddy waits and carries on by itself once you have (PCA Extension 1.33.4 or newer; with older versions, press Try again). Nothing is sent until it is ready.",
+      "The Verify page's Edit menu is now one flat list, with Blue header and Task line included.",
+      "Delete a work sample from the To-do list (right-click) or from Verify. It is set aside under Alternatives, where you can restore it. No file is erased.",
+      "After you mark a Pathways upload by hand, an Undo button appears beside that step on the Finalize bar.",
+      "When a new copy arrives for a sample you already verified, To-do and Next open Compare with every copy labeled. You keep one.",
+      "On a student's course cards, Needs review now has an amber border, and the blank line under the title is gone."
+      ],
+      "bugs": [
+      "A packet you re-upload to Pathways stays Completed when the family email was already sent.",
+      "Compare no longer says a paper can't be chosen right after you allow it as the sample.",
+      "Verify & next and Next no longer open a sample that is already verified.",
+      "Switching learning periods no longer flashes small empty windows.",
+        "Finished students' rows show the whole name instead of cutting it off."
+      ]
+    },
+    {
       "version": "5.0.41",
       "date": "2026-12-02",
       "features": [
