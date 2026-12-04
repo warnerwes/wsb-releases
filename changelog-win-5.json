@@ -1,6 +1,23 @@
 {
   "versions": [
     {
+      "version": "5.0.43",
+      "date": "2026-12-04",
+      "features": [
+        "Compare ranks sample thumbnails beside the open PDF. Click the course name above the thumbnails to switch courses for the same student and learning period. After you post a grade, the filed sample opens here for verification.",
+        "Click File to see details, edit or save the selected PDF, or open its Schoology assignment. The sidebar opens on demand and has a close button.",
+        "Re-download keeps your task summary and feedback by default and restores the sample header on the working PDF. Choose Redo pre-grading if you want Buddy to analyze the replacement again. Your posted grade is preserved.",
+        "For a posted video missing its Google Drive link, use File → Add video link. Download, transcription and upload progress appears beside the video controls. Retrying an interrupted upload reuses the same Drive file.",
+        "Grade and Compare use the same work-date picker. You can browse another learning period while keeping the paper open. Assignment rows follow the saved work date.",
+        "Click a filename in Just in to reopen its sample. In Draw, choose Learn pen and mark a short stroke to match its color and thickness."
+      ],
+      "bugs": [
+        "Opening a course, dropping a file on a course card or choosing a thumbnail during a refresh could close Buddy. These actions now finish on the course or paper you selected.",
+        "Compare shows a page placeholder while the PDF opens and keeps any thumbnails you opened.",
+        "Buddy now checks for its text-recognition tools at startup without flashing console windows."
+      ]
+    },
+    {
       "version": "5.0.42",
       "date": "2026-12-03",
       "features": [
