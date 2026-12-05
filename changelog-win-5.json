@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "5.0.44",
+      "date": "2026-12-04",
+      "features": [],
+      "bugs": [
+        "Finalize Samples opens Pathways in the Google Chrome profile with the PCA extension. If Buddy cannot find or open that profile, it shows setup steps so you can retry.",
+        "Reopening a finalized sample takes you back to Compare with its ranked thumbnails. Unread assignment comments are easier to find, and Buddy points out the Email family checkbox the first time it applies."
+      ]
+    },
+    {
       "version": "5.0.43",
       "date": "2026-12-04",
       "features": [
