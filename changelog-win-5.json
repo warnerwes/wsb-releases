@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "5.0.47",
+      "date": "2026-12-06",
+      "features": [
+        "In Compare, open the selected paper's Schoology grade beside its score. After grading the last paper in a queue, continue directly to choosing the course sample.",
+        "In a narrow roster window, expanded students show course previews and PDF drop targets side by side whenever they fit.",
+        "Preview the red sample header before choosing a paper. Open the Header tab beside File to adjust the blue header, read or edit the full task, and include a link or attach a file."
+      ],
+      "bugs": [
+        "Header attachment feedback now stays readable when it wraps, and saved attachments reopen from long Windows paths."
+      ]
+    },
+    {
       "version": "5.0.46",
       "date": "2026-12-05",
       "features": [
