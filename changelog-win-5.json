@@ -1,6 +1,23 @@
 {
   "versions": [
     {
+      "version": "5.0.46",
+      "date": "2026-12-05",
+      "features": [
+        "Turn on Compact rows beside Filter to see more students and their courses. Open a row to see its papers and packet progress. Click the × in the upper-right corner to fold it.",
+        "Drop files directly onto a student's course and keep working on the roster. Papers stay separate unless you choose to combine pages. Each drop has its own Undo.",
+        "Grade Schoology takes you through work that needs a posted grade. Back on the roster, open a course to choose its sample. Buddy opens the grade or work-date picker if a value is missing and adds the red header when you save your choice.",
+        "Draw starts with the dominant ink in the selected area. Use Learn pen to pick another stroke and match its color, texture, edge softness and tip shape in the saved PDF.",
+        "The Papers to packets guide in Quick Start shows how incoming papers become a finished student packet."
+      ],
+      "bugs": [
+        "With the calendar open in a narrow window, the student header and course papers can each use the full roster width.",
+        "Fixed PDF viewer crashes when changing pages or canceling a patch selection after zooming.",
+        "Schoology attachments with very long names now download on Windows and keep their file extensions when you open them for grading.",
+        "If Buddy loses contact with Pathways during an upload, it shows how to recover or check the archive before sending again."
+      ]
+    },
+    {
       "version": "5.0.44",
       "date": "2026-12-04",
       "features": [],
