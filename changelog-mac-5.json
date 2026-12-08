@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "5.0.48",
+      "date": "2026-12-07",
+      "features": [
+        "The roster fits more comfortably in narrow windows. Long course names wrap, and finalized packet controls and previews move below the student name when space is tight.",
+        "Student and learning period actions sit beside the student name. Each course has its own menu, and covered samples show the full name of the course that supplies the work.",
+        "Click Core work samples in the student menu to open a compact settings dialog with Save and Cancel always in view."
+      ],
+      "bugs": [
+        "Buddy retries interrupted update downloads and shows which attempt is running. If the download still fails, you can open the download page from the error message.",
+        "Disconnecting the PCA extension now stays off after you restart Buddy.",
+        "If macOS blocks Buddy from reading Chrome, Finalize now shows where to allow access in System Settings."
+      ]
+    },
+    {
       "version": "5.0.47",
       "date": "2026-12-06",
       "features": [
