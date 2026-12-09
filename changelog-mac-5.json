@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "5.0.50",
+      "date": "2026-12-08",
+      "features": [],
+      "bugs": [
+        "Buddy explains why it needs Documents access. If access to the work folder is denied, setup stays open and shows where to enable access in System Settings before trying again.",
+        "You can restore saved records while a previous work folder is offline and keep its saved location."
+      ]
+    },
+    {
       "version": "5.0.49",
       "date": "2026-12-08",
       "features": [],
