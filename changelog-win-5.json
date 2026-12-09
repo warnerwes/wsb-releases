@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "version": "5.0.50",
+      "date": "2026-12-08",
+      "features": [],
+      "bugs": [
+        "If Buddy cannot open the selected work folder during setup, you can retry or choose another setup. Restoring saved records keeps the previous work folder location even when it is offline."
+      ]
+    },
+    {
       "version": "5.0.49",
       "date": "2026-12-08",
       "features": [],
