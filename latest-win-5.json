@@ -14,15 +14,15 @@
       "notes": "New in this version:\n\u2022 Buddy now installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.\n\u2022 Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.\n\u2022 The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.\n\u2022 The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.\n\u2022 Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.\n\u2022 The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.\n\u2022 Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.\n\u2022 A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.\n\u2022 Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.\n\u2022 Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.\n\u2022 The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.\n\u2022 The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look.\n\nFixes:\n\u2022 Up and down arrows on number boxes respond when clicked.\n\u2022 The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.\n\u2022 Long student names in To-do shorten with an ellipsis instead of being cut off.\n\u2022 Checking an update's signature no longer flashes a console window."
     },
     "stable": {
-      "version": "5.0.49",
-      "tag": "v5.0.49",
+      "version": "5.0.50",
+      "tag": "v5.0.50",
       "asset": {
-        "name": "WorkSampleBuddy-5.0.49-windows.exe",
-        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.49/WorkSampleBuddy-5.0.49-windows.exe",
-        "size": 294695128,
-        "sha256": "61795920f57aec82e26904ab749845766572e3796cdb31586971b34f3e529fb0"
+        "name": "WorkSampleBuddy-5.0.50-windows.exe",
+        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.50/WorkSampleBuddy-5.0.50-windows.exe",
+        "size": 294673160,
+        "sha256": "0e93fd64fd4e7c944d677a6dc7c9d289f24990f22c668e96d56ecdd489e6cd50"
       },
-      "notes": "Fixes:\n\u2022 This release improves Chrome permission recovery during Finalize & Upload on Mac."
+      "notes": "Fixes:\n\u2022 If Buddy cannot open the selected work folder during setup, you can retry or choose another setup. Restoring saved records keeps the previous work folder location even when it is offline."
     }
   }
 }
