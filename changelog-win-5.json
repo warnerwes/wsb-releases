@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "5.0.52",
+      "date": "2026-12-15",
+      "features": [
+        "When Buddy guesses a work date, it asks you to check the paper. Review each sample for five seconds before approving its red header. Buddy remembers time spent on the same paper during this session.",
+        "Turbo skips the wait for the next learning period when Pathways accepts every required packet without a return. Turbo needs a PCA extension update that supplies these results.",
+        "Open Settings → About & help → My LP activity to see verified samples, pregrading and available Pathways results. After a confirmed sync, Buddy shares your name, school email and daily LP totals with the school. Student details stay out of this report.",
+        "Grade accepts extra credit and flags scores above the points possible. Grade and work date edits update the blue header preview. If the header is already printed, you can keep the paper or restart from the original."
+      ],
+      "bugs": [
+        "Buddy checks for remaining samples before calling a learning period complete. The completion row replaces the sample buttons with Back to Students, Stay here and Continue.",
+        "Header controls work on pending Schoology samples. Buddy also handles interruptions during paper changes and retries a busy video status update."
+      ]
+    },
+    {
       "version": "5.0.51",
       "date": "2026-12-13",
       "features": [
