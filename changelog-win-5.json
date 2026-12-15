@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "5.0.51",
+      "date": "2026-12-13",
+      "features": [
+        "Grade and sample review warn you when the same student submits an identical file for another course or assignment, even if the file was renamed.",
+        "Grade opens unread Chat first, then lets you switch to the rubric. Otherwise it opens the rubric the first time you grade an assignment in a session. You can see unread and rubric indicators even when the sidebar is collapsed.",
+        "To-do hides empty learning periods. In To-do and when verifying from Students, Next asks before you move to another period with work.",
+        "Grade and Verify keep the task summary above the sidebar tabs. Select Header to change the blue header, task line or link. In Schoology Grade, choose See assignment to review the full task and open its rubric.",
+        "When a new date falls in another learning period, choose where to keep the sample in the date picker before you apply the change.",
+        "Packets returned by Pathways stay on hold until you select Clear review. You can also place a packet on hold from the menu beside the student's name."
+      ],
+      "bugs": [
+        "You can edit a saved sample's link in Grade and restart from the original when a line is already printed on the page.",
+        "To-do and the grading queue leave out work from past school years.",
+        "Buddy opens more PDFs and stops a save if it cannot include every page.",
+        "Report a problem includes the description you enter."
+      ]
+    },
+    {
       "version": "5.0.50",
       "date": "2026-12-08",
       "features": [],
@@ -560,271 +578,21 @@
         "Celebration previews are available only for unlocked styles. Locked styles keep their illustration and unlock explanation, and become previewable after you earn them. Confetti remains available by default."
       ]
     },
-    {
-      "version": "5.0.9",
-      "date": "2026-11-07",
-      "features": [
-        "Half-screen windows place each student's details and action above a full-width course grid. Courses use two columns, then one in smaller panes, and return to the wider layout when the window grows."
-      ],
-      "bugs": [
-        "Pregraded submissions appear only once in To-do, under Post for review, instead of appearing under both Grade and Post. Different assignments for the same student stay separate.",
-        "Problem reports preserve error details, timestamps and the app version where the error occurred, making crashes and freezes easier to diagnose. Student and teacher names use consistent pseudonyms; student IDs remain available for tracing the affected records."
-      ]
-    },
-    {
-      "version": "5.0.8",
-      "date": "2026-11-06",
-      "features": [
-        "Keep feedback and Deeper analysis are available directly in the grading banner. At L2, the Rubric gear also offers Quick feedback and Deeper analysis while preserving teacher edits.",
-        "Pregrade sits beside Compare in the Rubric tab at L1 and L2, and is hidden at L0. AI gear options are hidden at L0 and L1. Turning on the To-do Pregrade switch at L0 offers basic OCR pregrading, a settings comparison, or Cancel. The To-do gear offers Pre-grade ungraded work and Automation Settings.",
-        "Works as LP can turn green after saving an eligible grade and date, before verification. Your explicit override is preserved.",
-        "Balanced compression runs automatically when saving or re-verifying PDFs with image reduction enabled. Oversized saved files offer Review compression or Keep file.",
-        "Reading & AI remembers the other computer’s address when switching between local and remote Ollama, and keeps the last five successful connections."
-      ],
-      "bugs": [
-        "The wider rubric sidebar keeps its spacing after switching tabs or closing Compare. Its controls wrap when needed and the gear is no longer clipped.",
-        "The fictional demo can open and grade its cached assignments without Schoology credentials. Live Schoology access still requires its connection settings.",
-        "A second pre-grade cannot start while deeper analysis is already running."
-      ]
-    },
-    {
-      "version": "5.0.7",
-      "date": "2026-11-06",
-      "features": [
-        "When complete grading is unavailable, Quick feedback prepares editable general advice without inventing a grade. The banner explains the limitation and the next useful action.",
-        "The feedback dropdown offers Deeper review to attempt every page using the existing reading tools. Page coverage is reported, and teacher comments, grades and intentionally cleared comments are preserved.",
-        "The rubric dropdown gently highlights ambiguous matches, outdated choices and workbook activities needing selection. Quick feedback remains available without choosing a rubric."
-      ],
-      "bugs": [
-        "Unread pages are identified as a reading limitation instead of an AI connection problem. Incomplete evidence does not produce a grade, and changing the rubric is not suggested as a remedy for unread pages.",
-        "AI connection errors open the current Reading & AI connection settings instead of the retired advanced three-model configuration screen."
-      ]
-    },
-    {
-      "version": "5.0.6",
-      "date": "2026-11-06",
-      "features": [
-        "The compact Task summary above the sidebar tabs expands when clicked. Edit opens the task editor in place, with Save and Cancel; changing tabs preserves your unsaved draft.",
-        "View Full History in About & help now shows complete notes for previous releases directly in the page. Older bundled release notes remain available offline, and Show recent versions returns to the compact list."
-      ],
-      "bugs": [
-        "The Task header uses only the space it needs, shows the assignment title when no summary exists, and keeps collapsed summaries to two lines. Moving the pointer over it does not expand it.",
-        "Rubric choices and explanatory text fit narrow sidebars. Criterion names and assessment values wrap without hiding their wording.",
-        "Task controls, including Open Schoology and the options menu, respond to hover. Escape cancels task editing, and the save shortcut saves the task without posting a comment."
-      ]
-    },
-    {
-      "version": "5.0.5",
-      "date": "2026-11-06",
-      "features": [
-        "The task summary stays above Chat, Task, Rubric and File. It uses at most two lines; hover to read the full summary or choose Edit summary to change it in Task.",
-        "Assignment options have separate expandable sections with complete directions, related materials and rubric previews. Equivalent assignments keep their approval instructions and base-rubric choice together."
-      ],
-      "bugs": [
-        "Bulleted assignment options and wrapped equivalent-work instructions are recognized consistently in the sidebar and grading. Rubric suggestions use named materials, links or option numbers, never attachment order.",
-        "Older cached directions can update their assignment choices without another download. Missing option directions prompt review before automatic rubric selection, and incomplete cached materials are clearly identified.",
-        "If no task summary is available, the sidebar shows the assignment title with Add summary without saving that title as the task."
-      ]
-    },
-    {
-      "version": "5.0.4",
-      "date": "2026-11-06",
-      "features": [
-        "Read the full assignment instructions and preview rubric criteria directly beneath each option. Confirm a match once to remember it for other papers from the same assignment; choose the rubric separately for each student's work.",
-        "Reading & AI now has a Test connection button, a visible model dropdown, and a count of the models found on the selected computer."
-      ],
-      "bugs": [
-        "When AI is unavailable, newly generated report-card comments use course-specific practice guidance, including age-appropriate early literacy and math wording.",
-        "PCA settings have consistent buttons, readable narrow-window layouts, and improved dark-mode fields. Advanced connection settings opens and scrolls to the right section; the temporary-file test is clearly labelled under Troubleshooting.",
-        "Changed assignment instructions, rubric criteria, or source worksheets prompt a review of saved option/rubric matches. Attachment reordering does not change a confirmed match.",
-        "The demo starts on LP1 and guides you through the real app controls. Older demos upgrade to include the Science sample needed to finalize the four-subject packet.",
-        "Tour instructions stay clear of the learning-period and To-do menus, including in smaller windows. Keep exploring preserves your practice work.",
-        "The demo asks you to match the grade and date printed on the worksheet, explains corrections, and offers a zoom reminder. Verify waits for the matching choices.",
-        "Request revision appears beside the grade choices only for samples linked to a downloaded Schoology submission. Grade tools wrap to fit narrow windows with larger text."
-      ]
-    },
-    {
-      "version": "5.0.3",
-      "date": "2026-11-05",
-      "features": [
-        "To-do actions are easier to scan: one main button, with other choices in an options menu. Draft emails, import choices and retry actions share the same compact layout.",
-        "History now brings demo email and upload activity together with posted grades. You can search the combined list without duplicate grade entries.",
-        "The Grade page, pre-grading and grade editor now use the same A/B/C/D/F scale and your chosen cutoffs.",
-        "Buddy asks before closing when a grade or comment needs your decision, and saves task text you are editing.",
-        "A new workspace starts with Reading & AI set to None. The welcome screen explains how to enable reading later."
-      ],
-      "bugs": [
-        "A PCA connection warning clears automatically after the connection check succeeds. The sync dropdown has more room for its arrow.",
-        "The demo tour highlights both grade and date, then guides you to Post after you choose a grade.",
-        "Unsupported saved grading scales show the standard scale and a clear explanation instead of inconsistent grades.",
-        "An update held by background work starts its installer once. Duplicate installers stop before changing files, and a failed installer lock stops safely."
-      ]
-    },
-    {
-      "version": "5.0.2",
-      "date": "2026-11-05",
-      "features": [
-        "Picking F now fills in 55 percent, not 50."
-      ],
-      "bugs": [
-        "After a normal update, Buddy no longer says it didn't close normally last time.",
-        "On Windows, Buddy now closes before the update starts. If a window can't close yet, nothing is installed, your update stays ready, and Buddy tells you.",
-        "In Add Student, the name hint no longer overlaps Grade Level, and the Add button matches Cancel.",
-        "After you move, rotate or remove a page with the keyboard in Grade, the page strip keeps its place, so pressing again acts on the same page.",
-        "A grade saved with no score no longer comes back as 0 when you reopen the paper, so it can't post a 0 you didn't type. The score stays empty.",
-        "If Buddy can't save a score you typed, it now keeps your comment and other changes, and asks for the score before you can post."
-      ]
-    },
-    {
-      "version": "5.0.1",
-      "date": "2026-11-04",
-      "features": [
-        "When you create family email drafts, the To-do reminds you to send them. Open drafts takes you to Gmail and clears the reminder.",
-        "Demo work samples now look like real student work, with layouts that vary by course and grade.",
-        "Review incoming sync is now one compact screen: every student's course changes sit beside the school calendar, and the line next to Apply says what will be deleted and what stays.",
-        "Student rows open and close faster, and empty cards now grow from their small thumbnail the way work samples do. The red badge stays on the open card.",
-        "Row opening and closing and celebrations now play even if your computer is set to reduce motion. To turn them off, untick Always play animations in Settings > Appearance & celebration.",
-        "In Grade, click any learning period on the folded strip to open the sidebar at that learning period.",
-        "A paper graded in Schoology is now predicted to work as its learning period's sample, and one scored 0 is predicted not to. One click changes it.",
-        "Move earlier and Move later are gone from the thumbnail menu. Drag a thumbnail, or use Alt+Up and Alt+Down."
-      ],
-      "bugs": [
-        "Debug logs now leave out the text of student work, AI replies and prompts.",
-        "You can go back from Grade to Choose on a paper already graded in Schoology, without posting it again.",
-        "The Works as sample button works again after you press Grade on a paper opened in Choose.",
-        "The mouse wheel over the thumbnails now moves only the thumbnails, not the page.",
-        "Ticked checkboxes show a tick instead of a solid square.",
-        "If you keep your calendar during a sync, the import message now says so instead of counting the packet's learning periods.",
-        "If no browser opens from Open drafts, your drafts reminder stays on the To-do."
-      ]
-    },
-    {
-      "version": "5.0.0",
-      "date": "2026-11-04",
-      "features": [
-        "Buddy installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.",
-        "The system tray offers Open Work Sample Buddy and Quit. The floating desktop bubble and pinned window are gone.",
-        "A new look: the beach course dashboard, calm sky working screens, and Light, Dark or Match my computer in Settings.",
-        "To-do brings work from every learning period into one list. New versions, possible course matches and files that couldn't be filed show as rows instead of pop-ups.",
-        "Grade and Verify share a page filmstrip: select pages to rotate, remove, reorder or combine, with Undo. The selection tools stay while a page is selected. Patch tools replace or adjust a page, or correct the work date.",
-        "The grade comment sits in the grading row and grows as you type. Chat, Task, Rubric and File are tabs beside the paper, and a comment waits on the Chat tab until you choose Post to thread or Keep with the grade.",
-        "Grade and Choose work the same way across learning periods. Compare papers side by side with the rubric in view, and work not yet graded opens in Grade.",
-        "Automatic pre-grading skips only work already graded in Schoology, and you turn it on or off from the To-do menu. When a pre-grade stops, it says why and what to do next.",
-        "Reading & AI offers None, OCR only or OCR + AI. Auto-configure says what this computer can run and suggests a model that fits.",
-        "Press ? on Grade, Verify or Report cards to see that screen's keyboard shortcuts.",
-        "Try everything in a demo workspace with made-up students and a guided tour. Nothing leaves your computer.",
-        "An empty roster now reads \"Your students go here.\"",
-        "Setup is simpler, Buddy finds your existing settings, saved records and work folders, and a recovery screen helps when a choice or reconnection is needed.",
-        "Settings are reorganised and tidier, with a Text size setting.",
-        "The Email family panel opens beside Finalize and does it all: see the email, tick which courses it lists, change the words for this student, or edit the template for every student. Drag its edge to make it wider. Finalize sends exactly what the panel shows, as an email or a Gmail draft: you choose on the Finalize bar.",
-        "Verify says plainly whether a sample is Verified, and when, with Unverify this sample right beside it. The blue button says what it will do, and verifying the last sample a student needs takes you to their Finalize screen when the packet is ready.",
-        "Thumbnails show for a moment whenever a paper opens, so you can see how long it is at a glance.",
-        "RoboSpark work arrives through the PCA extension, and configured folders and Google Drive are scanned at launch, on learning-period change and on F5.",
-        "Compress a large sample (Balanced or Smallest), and links stay clickable.",
-        "Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner. Check for updates shows the build and the time it last checked, so every click answers."
-      ],
-      "bugs": [
-        "Links survive rotation, headers, page-size fixes, merges and tall-page splits.",
-        "Recovery keeps your original databases and settings, and demo data stays separate from real work.",
-        "If the workspace goes offline mid-session, Buddy switches to read-only with a reconnect bar instead of failing to save.",
-        "Finalized packets stay protected until you unfinalize them, and missing or damaged samples and packets are rebuilt when you open them.",
-        "The bar on Verify no longer shows a square at each corner.",
-        "Filtered To-do and email actions keep the right assignment and student. Same-name students stay separate, and N/A and custom marks never post.",
-        "An older copy of Buddy can still open a database a newer copy has used. It stops only when a change made that unsafe, before changing anything, and says which version you need.",
-        "Opening Buddy while a copy is already open brings it to the front and says which copy it is, instead of seeming to do nothing.",
-        "The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.",
-        "Checking an update's signature no longer flashes a console window."
-      ]
-    },
-    {
-      "version": "5.0.0-beta.6",
-      "date": "2026-11-03",
-      "features": [
-        "Buddy now installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.",
-        "Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.",
-        "The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.",
-        "The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.",
-        "Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.",
-        "The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.",
-        "Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.",
-        "A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.",
-        "Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.",
-        "Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.",
-        "The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.",
-        "The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look."
-      ],
-      "bugs": [
-        "Up and down arrows on number boxes respond when clicked.",
-        "The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.",
-        "Long student names in To-do shorten with an ellipsis instead of being cut off.",
-        "Checking an update's signature no longer flashes a console window."
-      ]
-    },
-    {
-      "version": "5.0.0-beta.5",
-      "date": "2026-11-02",
-      "features": [
-        "To-do brings work from every learning period into one list, with clearer separation between your next actions and work awaiting a student.",
-        "Reading & AI offers None, OCR only, and OCR + AI, with a separate choice for automatic pregrading. Core sample defaults and individual student schedules are easier to adjust.",
-        "Grade groups Chat, Rubric and File tools into tabs. Comparison previews now include page thumbnails, and dragging the thumbnail viewport pans the page.",
-        "Finalize remembers your Email family choice. PDF output and appearance settings are more compact, with clearer PCA sample guidance.",
-        "Fresh coastal update artwork and new Buddy app icons."
-      ],
-      "bugs": [
-        "Page thumbnails stay centered and stable when selecting, reordering and resizing. Finalized packets remain protected until you unfinalize them.",
-        "Changing Reading & AI settings safely holds background work and preserves teacher edits and paused queues.",
-        "Receipt recovery handles more locally captured PDF and HTML files, offers manual filing when needed, and provides more useful diagnostics.",
-        "Filtered To-do and email actions retain the correct assignment and student. Finishing Verify returns to To-do, and Finalize shows clearer progress."
-      ]
-    },
-    {
-      "version": "5.0.0-beta.4",
-      "date": "2026-10-31",
-      "features": [
-        "Buddy finds existing real settings, saved records and work folders, including managed script profiles. A redesigned recovery screen helps when a choice or reconnection is needed.",
-        "Grade and Verify share a floating page filmstrip with multi-page selection, rotation and reordering. Assignments and Chat/Rubric panels open by click and close with X.",
-        "Empty Schoology-linked course cards open the course inside Buddy by default; Add PDF remains available for manual work.",
-        "Simpler grading, appearance and AI settings, with text size beside the theme selector and guided local-model setup.",
-        "Completion email settings and template editing are available from the Finalize bar, with clearer message previews."
-      ],
-      "bugs": [
-        "Recovery keeps original databases and settings, separates demo data from real work, and preserves offline work-folder locations.",
-        "Settings Cancel restores unsaved choices; row transitions, verification controls and completion celebrations are smoother.",
-        "The installer no longer shows the obsolete incompatibility warning."
-      ]
-    },
-    {
-      "version": "5.0.0-beta.3",
-      "date": "2026-10-30",
-      "features": [
-        "When RoboSpark work can't be delivered, Buddy offers Check connection, Settings, Try again, Send debug report and Copy details, with advice that fits whether a workspace is open."
-      ],
-      "bugs": [
-        "On a workspace opened before its first import, students and \"See N due\" respond when clicked; the learning-period chooser shows its full dates.",
-        "The beach shows behind \"+ Add student\" instead of a light band."
-      ]
-    },
-    {
-      "version": "5.0.0-beta.2",
-      "date": "2026-10-01",
-      "features": [
-        "Imports in To-do: new versions, possible course matches, files that couldn't be filed or opened, and Drive sign-in show as rows instead of pop-ups; keeping or replacing a sample can be undone.",
-        "Compress a large sample (Balanced or Smallest); links stay clickable.",
-        "Run setup again, Mark as emailed, and a Text size setting.",
-        "Configured folders, Google Drive and RoboSpark are scanned at launch, on learning-period change and on F5.",
-        "Student Actions, recent family email history and course work sources are available from the sample matrix.",
-        "The system tray offers Open Work Sample Buddy and Quit; the floating desktop bubble and pinned window are retired."
-      ],
-      "bugs": [
-        "Links survive rotation, headers, page-size fixes, merges and tall-page splits.",
-        "Settings Cancel no longer resets app state; same-name students stay separate; failed Schoology syncs retry; N/A and custom marks never post.",
-        "Many roster, intake, verification, finalize and email fixes from the September feature audit.",
-        "Feedback between Date and Details grows and shrinks as you type. Sample selection happens later in Incoming.",
-        "Select pages to rotate, remove or combine onto one sheet, with Undo. The pin explanation can be closed and reopened.",
-        "Long course names wrap without clipping or uneven paper alignment; obsolete course-term work links are refused.",
-        "Improved reliability when PDFs are read, rendered and closed in the background."
-      ]
-    },
+    {"version":"5.0.9","date":"2026-11-07","features":["Half-screen windows place each student's details and action above a full-width course grid. Courses use two columns, then one in smaller panes, and return to the wider layout when the window grows."],"bugs":["Pregraded submissions appear only once in To-do, under Post for review, instead of appearing under both Grade and Post. Different assignments for the same student stay separate.","Problem reports preserve error details, timestamps and the app version where the error occurred, making crashes and freezes easier to diagnose. Student and teacher names use consistent pseudonyms; student IDs remain available for tracing the affected records."]},
+    {"version":"5.0.8","date":"2026-11-06","features":["Keep feedback and Deeper analysis are available directly in the grading banner. At L2, the Rubric gear also offers Quick feedback and Deeper analysis while preserving teacher edits.","Pregrade sits beside Compare in the Rubric tab at L1 and L2, and is hidden at L0. AI gear options are hidden at L0 and L1. Turning on the To-do Pregrade switch at L0 offers basic OCR pregrading, a settings comparison, or Cancel. The To-do gear offers Pre-grade ungraded work and Automation Settings.","Works as LP can turn green after saving an eligible grade and date, before verification. Your explicit override is preserved.","Balanced compression runs automatically when saving or re-verifying PDFs with image reduction enabled. Oversized saved files offer Review compression or Keep file.","Reading & AI remembers the other computer’s address when switching between local and remote Ollama, and keeps the last five successful connections."],"bugs":["The wider rubric sidebar keeps its spacing after switching tabs or closing Compare. Its controls wrap when needed and the gear is no longer clipped.","The fictional demo can open and grade its cached assignments without Schoology credentials. Live Schoology access still requires its connection settings.","A second pre-grade cannot start while deeper analysis is already running."]},
+    {"version":"5.0.7","date":"2026-11-06","features":["When complete grading is unavailable, Quick feedback prepares editable general advice without inventing a grade. The banner explains the limitation and the next useful action.","The feedback dropdown offers Deeper review to attempt every page using the existing reading tools. Page coverage is reported, and teacher comments, grades and intentionally cleared comments are preserved.","The rubric dropdown gently highlights ambiguous matches, outdated choices and workbook activities needing selection. Quick feedback remains available without choosing a rubric."],"bugs":["Unread pages are identified as a reading limitation instead of an AI connection problem. Incomplete evidence does not produce a grade, and changing the rubric is not suggested as a remedy for unread pages.","AI connection errors open the current Reading & AI connection settings instead of the retired advanced three-model configuration screen."]},
+    {"version":"5.0.6","date":"2026-11-06","features":["The compact Task summary above the sidebar tabs expands when clicked. Edit opens the task editor in place, with Save and Cancel; changing tabs preserves your unsaved draft.","View Full History in About & help now shows complete notes for previous releases directly in the page. Older bundled release notes remain available offline, and Show recent versions returns to the compact list."],"bugs":["The Task header uses only the space it needs, shows the assignment title when no summary exists, and keeps collapsed summaries to two lines. Moving the pointer over it does not expand it.","Rubric choices and explanatory text fit narrow sidebars. Criterion names and assessment values wrap without hiding their wording.","Task controls, including Open Schoology and the options menu, respond to hover. Escape cancels task editing, and the save shortcut saves the task without posting a comment."]},
+    {"version":"5.0.5","date":"2026-11-06","features":["The task summary stays above Chat, Task, Rubric and File. It uses at most two lines; hover to read the full summary or choose Edit summary to change it in Task.","Assignment options have separate expandable sections with complete directions, related materials and rubric previews. Equivalent assignments keep their approval instructions and base-rubric choice together."],"bugs":["Bulleted assignment options and wrapped equivalent-work instructions are recognized consistently in the sidebar and grading. Rubric suggestions use named materials, links or option numbers, never attachment order.","Older cached directions can update their assignment choices without another download. Missing option directions prompt review before automatic rubric selection, and incomplete cached materials are clearly identified.","If no task summary is available, the sidebar shows the assignment title with Add summary without saving that title as the task."]},
+    {"version":"5.0.4","date":"2026-11-06","features":["Read the full assignment instructions and preview rubric criteria directly beneath each option. Confirm a match once to remember it for other papers from the same assignment; choose the rubric separately for each student's work.","Reading & AI now has a Test connection button, a visible model dropdown, and a count of the models found on the selected computer."],"bugs":["When AI is unavailable, newly generated report-card comments use course-specific practice guidance, including age-appropriate early literacy and math wording.","PCA settings have consistent buttons, readable narrow-window layouts, and improved dark-mode fields. Advanced connection settings opens and scrolls to the right section; the temporary-file test is clearly labelled under Troubleshooting.","Changed assignment instructions, rubric criteria, or source worksheets prompt a review of saved option/rubric matches. Attachment reordering does not change a confirmed match.","The demo starts on LP1 and guides you through the real app controls. Older demos upgrade to include the Science sample needed to finalize the four-subject packet.","Tour instructions stay clear of the learning-period and To-do menus, including in smaller windows. Keep exploring preserves your practice work.","The demo asks you to match the grade and date printed on the worksheet, explains corrections, and offers a zoom reminder. Verify waits for the matching choices.","Request revision appears beside the grade choices only for samples linked to a downloaded Schoology submission. Grade tools wrap to fit narrow windows with larger text."]},
+    {"version":"5.0.3","date":"2026-11-05","features":["To-do actions are easier to scan: one main button, with other choices in an options menu. Draft emails, import choices and retry actions share the same compact layout.","History now brings demo email and upload activity together with posted grades. You can search the combined list without duplicate grade entries.","The Grade page, pre-grading and grade editor now use the same A/B/C/D/F scale and your chosen cutoffs.","Buddy asks before closing when a grade or comment needs your decision, and saves task text you are editing.","A new workspace starts with Reading & AI set to None. The welcome screen explains how to enable reading later."],"bugs":["A PCA connection warning clears automatically after the connection check succeeds. The sync dropdown has more room for its arrow.","The demo tour highlights both grade and date, then guides you to Post after you choose a grade.","Unsupported saved grading scales show the standard scale and a clear explanation instead of inconsistent grades.","An update held by background work starts its installer once. Duplicate installers stop before changing files, and a failed installer lock stops safely."]},
+    {"version":"5.0.2","date":"2026-11-05","features":["Picking F now fills in 55 percent, not 50."],"bugs":["After a normal update, Buddy no longer says it didn't close normally last time.","On Windows, Buddy now closes before the update starts. If a window can't close yet, nothing is installed, your update stays ready, and Buddy tells you.","In Add Student, the name hint no longer overlaps Grade Level, and the Add button matches Cancel.","After you move, rotate or remove a page with the keyboard in Grade, the page strip keeps its place, so pressing again acts on the same page.","A grade saved with no score no longer comes back as 0 when you reopen the paper, so it can't post a 0 you didn't type. The score stays empty.","If Buddy can't save a score you typed, it now keeps your comment and other changes, and asks for the score before you can post."]},
+    {"version":"5.0.1","date":"2026-11-04","features":["When you create family email drafts, the To-do reminds you to send them. Open drafts takes you to Gmail and clears the reminder.","Demo work samples now look like real student work, with layouts that vary by course and grade.","Review incoming sync is now one compact screen: every student's course changes sit beside the school calendar, and the line next to Apply says what will be deleted and what stays.","Student rows open and close faster, and empty cards now grow from their small thumbnail the way work samples do. The red badge stays on the open card.","Row opening and closing and celebrations now play even if your computer is set to reduce motion. To turn them off, untick Always play animations in Settings > Appearance & celebration.","In Grade, click any learning period on the folded strip to open the sidebar at that learning period.","A paper graded in Schoology is now predicted to work as its learning period's sample, and one scored 0 is predicted not to. One click changes it.","Move earlier and Move later are gone from the thumbnail menu. Drag a thumbnail, or use Alt+Up and Alt+Down."],"bugs":["Debug logs now leave out the text of student work, AI replies and prompts.","You can go back from Grade to Choose on a paper already graded in Schoology, without posting it again.","The Works as sample button works again after you press Grade on a paper opened in Choose.","The mouse wheel over the thumbnails now moves only the thumbnails, not the page.","Ticked checkboxes show a tick instead of a solid square.","If you keep your calendar during a sync, the import message now says so instead of counting the packet's learning periods.","If no browser opens from Open drafts, your drafts reminder stays on the To-do."]},
+    {"version":"5.0.0","date":"2026-11-04","features":["Buddy installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.","The system tray offers Open Work Sample Buddy and Quit. The floating desktop bubble and pinned window are gone.","A new look: the beach course dashboard, calm sky working screens, and Light, Dark or Match my computer in Settings.","To-do brings work from every learning period into one list. New versions, possible course matches and files that couldn't be filed show as rows instead of pop-ups.","Grade and Verify share a page filmstrip: select pages to rotate, remove, reorder or combine, with Undo. The selection tools stay while a page is selected. Patch tools replace or adjust a page, or correct the work date.","The grade comment sits in the grading row and grows as you type. Chat, Task, Rubric and File are tabs beside the paper, and a comment waits on the Chat tab until you choose Post to thread or Keep with the grade.","Grade and Choose work the same way across learning periods. Compare papers side by side with the rubric in view, and work not yet graded opens in Grade.","Automatic pre-grading skips only work already graded in Schoology, and you turn it on or off from the To-do menu. When a pre-grade stops, it says why and what to do next.","Reading & AI offers None, OCR only or OCR + AI. Auto-configure says what this computer can run and suggests a model that fits.","Press ? on Grade, Verify or Report cards to see that screen's keyboard shortcuts.","Try everything in a demo workspace with made-up students and a guided tour. Nothing leaves your computer.","An empty roster now reads \"Your students go here.\"","Setup is simpler, Buddy finds your existing settings, saved records and work folders, and a recovery screen helps when a choice or reconnection is needed.","Settings are reorganised and tidier, with a Text size setting.","The Email family panel opens beside Finalize and does it all: see the email, tick which courses it lists, change the words for this student, or edit the template for every student. Drag its edge to make it wider. Finalize sends exactly what the panel shows, as an email or a Gmail draft: you choose on the Finalize bar.","Verify says plainly whether a sample is Verified, and when, with Unverify this sample right beside it. The blue button says what it will do, and verifying the last sample a student needs takes you to their Finalize screen when the packet is ready.","Thumbnails show for a moment whenever a paper opens, so you can see how long it is at a glance.","RoboSpark work arrives through the PCA extension, and configured folders and Google Drive are scanned at launch, on learning-period change and on F5.","Compress a large sample (Balanced or Smallest), and links stay clickable.","Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner. Check for updates shows the build and the time it last checked, so every click answers."],"bugs":["Links survive rotation, headers, page-size fixes, merges and tall-page splits.","Recovery keeps your original databases and settings, and demo data stays separate from real work.","If the workspace goes offline mid-session, Buddy switches to read-only with a reconnect bar instead of failing to save.","Finalized packets stay protected until you unfinalize them, and missing or damaged samples and packets are rebuilt when you open them.","The bar on Verify no longer shows a square at each corner.","Filtered To-do and email actions keep the right assignment and student. Same-name students stay separate, and N/A and custom marks never post.","An older copy of Buddy can still open a database a newer copy has used. It stops only when a change made that unsafe, before changing anything, and says which version you need.","Opening Buddy while a copy is already open brings it to the front and says which copy it is, instead of seeming to do nothing.","The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.","Checking an update's signature no longer flashes a console window."]},
+    {"version":"5.0.0-beta.6","date":"2026-11-03","features":["Buddy now installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.","Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.","The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.","The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.","Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.","The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.","Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.","A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.","Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.","Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.","The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.","The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look."],"bugs":["Up and down arrows on number boxes respond when clicked.","The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.","Long student names in To-do shorten with an ellipsis instead of being cut off.","Checking an update's signature no longer flashes a console window."]},
+    {"version":"5.0.0-beta.5","date":"2026-11-02","features":["To-do brings work from every learning period into one list, with clearer separation between your next actions and work awaiting a student.","Reading & AI offers None, OCR only, and OCR + AI, with a separate choice for automatic pregrading. Core sample defaults and individual student schedules are easier to adjust.","Grade groups Chat, Rubric and File tools into tabs. Comparison previews now include page thumbnails, and dragging the thumbnail viewport pans the page.","Finalize remembers your Email family choice. PDF output and appearance settings are more compact, with clearer PCA sample guidance.","Fresh coastal update artwork and new Buddy app icons."],"bugs":["Page thumbnails stay centered and stable when selecting, reordering and resizing. Finalized packets remain protected until you unfinalize them.","Changing Reading & AI settings safely holds background work and preserves teacher edits and paused queues.","Receipt recovery handles more locally captured PDF and HTML files, offers manual filing when needed, and provides more useful diagnostics.","Filtered To-do and email actions retain the correct assignment and student. Finishing Verify returns to To-do, and Finalize shows clearer progress."]},
+    {"version":"5.0.0-beta.4","date":"2026-10-31","features":["Buddy finds existing real settings, saved records and work folders, including managed script profiles. A redesigned recovery screen helps when a choice or reconnection is needed.","Grade and Verify share a floating page filmstrip with multi-page selection, rotation and reordering. Assignments and Chat/Rubric panels open by click and close with X.","Empty Schoology-linked course cards open the course inside Buddy by default; Add PDF remains available for manual work.","Simpler grading, appearance and AI settings, with text size beside the theme selector and guided local-model setup.","Completion email settings and template editing are available from the Finalize bar, with clearer message previews."],"bugs":["Recovery keeps original databases and settings, separates demo data from real work, and preserves offline work-folder locations.","Settings Cancel restores unsaved choices; row transitions, verification controls and completion celebrations are smoother.","The installer no longer shows the obsolete incompatibility warning."]},
+    {"version":"5.0.0-beta.3","date":"2026-10-30","features":["When RoboSpark work can't be delivered, Buddy offers Check connection, Settings, Try again, Send debug report and Copy details, with advice that fits whether a workspace is open."],"bugs":["On a workspace opened before its first import, students and \"See N due\" respond when clicked; the learning-period chooser shows its full dates.","The beach shows behind \"+ Add student\" instead of a light band."]},
+    {"version":"5.0.0-beta.2","date":"2026-10-01","features":["Imports in To-do: new versions, possible course matches, files that couldn't be filed or opened, and Drive sign-in show as rows instead of pop-ups; keeping or replacing a sample can be undone.","Compress a large sample (Balanced or Smallest); links stay clickable.","Run setup again, Mark as emailed, and a Text size setting.","Configured folders, Google Drive and RoboSpark are scanned at launch, on learning-period change and on F5.","Student Actions, recent family email history and course work sources are available from the sample matrix.","The system tray offers Open Work Sample Buddy and Quit; the floating desktop bubble and pinned window are retired."],"bugs":["Links survive rotation, headers, page-size fixes, merges and tall-page splits.","Settings Cancel no longer resets app state; same-name students stay separate; failed Schoology syncs retry; N/A and custom marks never post.","Many roster, intake, verification, finalize and email fixes from the September feature audit.","Feedback between Date and Details grows and shrinks as you type. Sample selection happens later in Incoming.","Select pages to rotate, remove or combine onto one sheet, with Undo. The pin explanation can be closed and reopened.","Long course names wrap without clipping or uneven paper alignment; obsolete course-term work links are refused.","Improved reliability when PDFs are read, rendered and closed in the background."]},
     {"version":"5.0.0-beta.1","date":"2026-09-25","features":["PySide6 rebuild, local beta"],"bugs":[]},
     {"version":"4.2.32-beta.6","date":"2026-09-19","features":["PCA and RoboSpark keep new samples for review while a student's packet is open, including alternatives for classes with saved work.","Compare incoming alternatives with the currently saved sample, and preserve it in history when choosing another file or mixing pages."],"bugs":["Finalized packets skip further PCA and RoboSpark samples for that student, school year, and learning period.","Source identity and available provider details survive verification so repeat scans recognize saved samples.","Fixed PCA alternatives losing their downloaded files and fixed history recovery when a temporary download is gone.","PCA scans open sample review, and simultaneous scan completions no longer open duplicate review dialogs."]},
     {"version":"4.2.32-beta.5","date":"2026-09-19","features":["Compare multiple samples for the same class with page previews, zoom, and available assignment details, then keep the whole file you prefer.","Open Mix pages when needed to combine, reorder, rotate, or remove pages from different samples.","Receive batches of RoboSpark work samples through Chrome while preserving each assignment's metadata and keeping alternatives available for review."],"bugs":["Fixed incoming samples being discarded just because their filenames matched.","Failed replacements and page combinations preserve the current sample and original files.","Fixed pressing Enter in the preview page number accidentally accepting the sample."]},
