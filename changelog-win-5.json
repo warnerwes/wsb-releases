@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "5.0.53",
+      "date": "2026-12-16",
+      "features": [
+        "Open To-do > See activity for your Dashboard, Celebrations and History. The dashboard shows review time and grade and date changes for samples with recorded data.",
+        "Earn a token when you finish a learning period and an extra token for a Perfect LP when Pathways confirms every required packet was accepted on the first try. Spend tokens on celebration styles and upgrades.",
+        "During the five-second review, Buddy highlights what to check on the paper instead of counting down. The button shows when Buddy is saving.",
+        "Skills reflections can earn partial credit for what students learned and how they learned it. Deeper analysis can suggest a grade even without a rubric."
+      ],
+      "bugs": [
+        "When you compare pre-grade changes, Buddy makes room for both versions. Choose Done to bring back grading controls and reminders.",
+        "Post & next keeps unposted work in the grading queue. If the next sample needs a Schoology grade, Buddy opens Grade first and returns to the sample after you post.",
+        "The extra-credit reminder stays by Post when you close the score picker. Newly verified samples keep the printed points when you change the date or rebuild the PDF.",
+        "Buddy gives waiting report-card requests priority over preparing other screens in the background.",
+        "Buddy retries Google Drive when your work folder opens before your saved papers are available. You can open the folder path, check a recent PDF and select Check again or Reconnect to my work.",
+        "Buddy does less repeat work when opening To-do, saving samples, viewing PDFs, refreshing Students and switching themes."
+      ]
+    },
+    {
       "version": "5.0.52",
       "date": "2026-12-15",
       "features": [
