@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version": "5.0.55",
+      "date": "2026-12-18",
+      "features": [
+        "Reconnect to my work can now recognize renamed samples by the student and course on the first page or in the filename. Buddy also remembers a fingerprint of newly verified PDFs on this computer.",
+        "If Buddy cannot identify a paper, choose Find PDF for one missing sample to browse nearby files. Compare the previews and repair only the links you confirm. Buddy backs up your records first."
+      ],
+      "bugs": [
+        "When you review nearby scans, Buddy skips duplicate previews when it can and prevents the same PDF from filling two courses in one guided repair."
+      ]
+    },
+    {
       "version": "5.0.54",
       "date": "2026-12-18",
       "features": [
