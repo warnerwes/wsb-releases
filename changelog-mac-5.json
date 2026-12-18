@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "5.0.54",
+      "date": "2026-12-18",
+      "features": [
+        "If papers move or get renamed, choose Reconnect to my work. Compare the saved and found locations, preview each PDF and repair the links you approve. Buddy backs up your records first.",
+        "When Buddy recognizes an archived paper or finds competing copies, you can inspect the PDF without changing its link.",
+        "For a missing sample, you can locate the PDF, restore it when saved copies are available or mark the sample missing for replacement."
+      ],
+      "bugs": [
+        "A single missing sample can now be flagged even when the rest of the work folder opens normally.",
+        "Reconnect checks nearby folders for moved work. A possible backup stays separate until you choose a folder."
+      ]
+    },
+    {
       "version": "5.0.53",
       "date": "2026-12-16",
       "features": [
