@@ -14,15 +14,15 @@
       "notes": "New in this version:\n\u2022 Buddy now installs just for you on Windows, so updates stop asking for permission. If an older copy is still installed for everyone on this computer, Buddy offers Remove it or Not now. Once it is removed, other teachers on that computer install Buddy for themselves.\n\u2022 Checking, downloading and preparing an update all happen in the update window. Downloads have a real Cancel, and an update you put off comes back through the banner.\n\u2022 The grading page's bottom band is one paper surface. Page tools sit on their own tab, and a thumbnail's grip shows only while the pointer is over it.\n\u2022 The grade comment sits in the grading row and grows as you type, then folds when you click away. On the Chat tab it waits as a dashed bubble until you choose Post to thread or Keep with the grade.\n\u2022 Task has its own tab between Chat and Rubric, and Chat runs the full height of the panel with the reply box at the bottom.\n\u2022 The demo tour brings each step's screen forward and hands you a worksheet to drag on the drop step. Its slides always play.\n\u2022 Automatic pre-grading now skips only work already graded in Schoology, and pre-grades everything else in any learning period. Turn it on or off from the To-do menu.\n\u2022 A pre-grade with any model output shows it with a banner instead of stopping. One that does stop says why and what to do next.\n\u2022 Reading & AI: click anywhere on a None, OCR only or OCR + AI card. Auto-configure says what this computer can run and suggests a model that fits.\n\u2022 Grade and Choose work the same way across learning periods, and a student's row unfolds out of its header as one motion. Work not yet graded opens in Grade, and a missing upload offers Check upload.\n\u2022 The Appearance, PDF output and Schoology settings pages are tidier, with matching controls and aligned rows.\n\u2022 The welcome wizard's folder step shows the records it found as one clear card, and the setup screens share one look.\n\nFixes:\n\u2022 Up and down arrows on number boxes respond when clicked.\n\u2022 The window no longer freezes briefly at a session's first message, and report card progress stays smooth while a job runs.\n\u2022 Long student names in To-do shorten with an ellipsis instead of being cut off.\n\u2022 Checking an update's signature no longer flashes a console window."
     },
     "stable": {
-      "version": "5.0.55",
-      "tag": "v5.0.55",
+      "version": "5.0.56",
+      "tag": "v5.0.56",
       "asset": {
-        "name": "WorkSampleBuddy-5.0.55-windows.exe",
-        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.55/WorkSampleBuddy-5.0.55-windows.exe",
-        "size": 300702408,
-        "sha256": "cfd09d3ef37b1b9228d03895c71a895826174d446f23e94fd11cac5f14cbfbe3"
+        "name": "WorkSampleBuddy-5.0.56-windows.exe",
+        "url": "https://github.com/warnerwes/wsb-releases/releases/download/v5.0.56/WorkSampleBuddy-5.0.56-windows.exe",
+        "size": 300722936,
+        "sha256": "1add0bb8c596c50982339bf8dfc0e0148c7823602cbe8451c59a8cb539418b32"
       },
-      "notes": "New in this version:\n\u2022 Reconnect to my work can now recognize renamed samples by the student and course on the first page or in the filename. Buddy also remembers a fingerprint of newly verified PDFs on this computer.\n\u2022 If Buddy cannot identify a paper, choose Find PDF for one missing sample to browse nearby files. Compare the previews and repair only the links you confirm. Buddy backs up your records first.\n\nFixes:\n\u2022 When you review nearby scans, Buddy skips duplicate previews when it can and prevents the same PDF from filling two courses in one guided repair."
+      "notes": "New in this version:\n\u2022 Already submitted work in Pathways and deleted the PDFs? Choose Remove old links in the missing-files warning. Select one missing file or a past learning period. Buddy backs up your records and keeps completed work complete. You can undo the change before you click Done.\n\nFixes:\n\u2022 With the updated PCA extension, uploads can wait up to three minutes for a Pathways sync. When you see Waiting for Pathways sync, leave the upload open. Buddy continues automatically when the sync finishes."
     }
   }
 }
