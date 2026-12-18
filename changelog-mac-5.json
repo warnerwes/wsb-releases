@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "5.0.56",
+      "date": "2026-12-18",
+      "features": [
+        "Already submitted work in Pathways and deleted the PDFs? Choose Remove old links in the missing-files warning. Select one missing file or a past learning period. Buddy backs up your records and keeps completed work complete. You can undo the change before you click Done."
+      ],
+      "bugs": [
+        "With the updated PCA extension, uploads can wait up to three minutes for a Pathways sync. When you see Waiting for Pathways sync, leave the upload open. Buddy continues automatically when the sync finishes."
+      ]
+    },
+    {
       "version": "5.0.55",
       "date": "2026-12-18",
       "features": [
